@@ -1,0 +1,69 @@
+{
+    "name": "@browser/mcp",
+    "version": "1.0.0",
+    "description": "A comprehensive Browser MCP server for web automation through the Model Context Protocol",
+    "main": "src/server.js",
+    "type": "module",
+    "bin": {
+        "browser-mcp": "src/server.js",
+        "selenium-mcp": "src/server.js",
+        "selenium-mcp-new": "src/server.js"
+    },
+    "files": [
+        "src/",
+        "README.md",
+        "LICENSE"
+    ],
+    "scripts": {
+        "start": "node src/server.js",
+        "dev": "node --inspect src/server.js",
+        "test": "node examples/test-client.js",
+        "test:tools": "node examples/test-all-tools.js",
+        "test:comprehensive": "node examples/test-comprehensive-tools.js",
+        "test:all": "npm run test:comprehensive",
+        "test:page-objects": "node examples/page-object-example.js",
+        "server:inspect": "npx @modelcontextprotocol/inspector npm run start",
+        "lint": "eslint src/ examples/",
+        "lint:fix": "eslint src/ examples/ --fix",
+        "format": "prettier --write \"src/**/*.js\" \"examples/**/*.js\"",
+        "format:check": "prettier --check \"src/**/*.js\" \"examples/**/*.js\"",
+        "clean": "rm -rf docs/ node_modules/.cache",
+        "prepublishOnly": "npm run test && npm run lint && npm run format:check",
+        "verify:package": "npm pack --dry-run && npm audit"
+    },
+    "keywords": [
+        "browser",
+        "mcp",
+        "model-context-protocol",
+        "web-automation",
+        "testing",
+        "browser-automation",
+        "selenium"
+    ],
+    "author": "QA Automation Engineer",
+    "license": "MIT",
+      "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "selenium-webdriver": "^4.15.0"
+  },
+    "devDependencies": {
+        "eslint": "^8.54.0",
+        "eslint-config-standard": "^17.1.0",
+        "eslint-plugin-import": "^2.29.0",
+        "eslint-plugin-n": "^16.3.1",
+        "eslint-plugin-promise": "^6.1.1",
+        "jsdoc": "^4.0.2",
+        "prettier": "^3.1.0"
+    },
+    "engines": {
+        "node": ">=16.0.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/your-username/browser-mcp-server.git"
+    },
+    "bugs": {
+        "url": "https://github.com/your-username/browser-mcp-server/issues"
+    },
+    "homepage": "https://github.com/your-username/browser-mcp-server#readme"
+}

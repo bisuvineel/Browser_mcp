@@ -46,8 +46,8 @@ For development or customization:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/browser-mcp-server.git
-   cd browser-mcp-server
+   git clone https://github.com/bisuvineel/Browser_mcp.git
+   cd Browser_mcp
    ```
 
 2. **Install dependencies**
@@ -544,8 +544,8 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ## 🙋‍♂️ Support
 
-- **Issues**: [GitHub Issues](https://github.com/your-username/browser-mcp-server/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/your-username/browser-mcp-server/discussions)
+- **Issues**: [GitHub Issues](https://github.com/bisuvineel/Browser_mcp/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/bisuvineel/Browser_mcp/discussions)
 - **Documentation**: [API Docs](./docs/)
 
 ## 🗺️ Roadmap
